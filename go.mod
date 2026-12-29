@@ -4,7 +4,7 @@ require (
     github.com/99designs/gqlgen             v0.17.85
     github.com/gorilla/mux                  v1.8.1                                // last maintained 2 years ago (at least)
     github.com/jinzhu/copier                v0.4.0
-    gorm.io/gorm                            v1.9.2
+    gorm.io/gorm                            v1.31.2
     github.com/jmattheis/go-timemath        v1.0.1                                // last maintained 7 years ago (at least)
     github.com/joho/godotenv                v1.5.1
     github.com/kelseyhightower/envconfig    v1.4.0
