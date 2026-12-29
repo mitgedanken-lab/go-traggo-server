@@ -22,14 +22,6 @@
     </a>
 </p>
 
-> [!WARNING]
-> **This project is no longer maintained and has been archived.**
->
-> The number of pull requests and security reports has grown beyond what I can and want to handle.
-> My other projects are getting busier as well, so I've decided to focus on those instead.
->
-> Feel free to fork it. Thanks to everyone who contributed to and used Traggo!
-
 Traggo is a tag-based time tracking tool. In Traggo there are no tasks, only [tagged](https://traggo.net/terminology/#tag) [time spans](https://traggo.net/terminology/#timespan).
 
 With [tags](https://traggo.net/terminology/#tag), Traggo tries to be as customizable as possible, f.ex. if you work on different projects you could add a `project`-tag.
